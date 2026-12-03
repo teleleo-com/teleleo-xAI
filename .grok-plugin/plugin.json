@@ -1,0 +1,11 @@
+{
+  "name": "teleleo",
+  "version": "0.1.0",
+  "description": "Access your Teleleo SIMs, read and send SMS, check call history, and read available call transcripts through Teleleo's hosted MCP server.",
+  "author": {
+    "name": "Teleleo"
+  },
+  "logo": "assets/logo.png",
+  "homepage": "https://teleleo.com",
+  "repository": "https://github.com/teleleo-com/teleleo-xAI"
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "teleleo": { "type": "http", "url": "https://mcp.teleleo.com/mcp" }
+  }
+}
