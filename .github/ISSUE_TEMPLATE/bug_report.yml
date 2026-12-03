@@ -1,0 +1,60 @@
+name: Bug report
+description: The plugin does something wrong in Grok, Grok Bot or Cursor, or a manifest is wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never paste SMS text, phone numbers, access tokens or other personal data into an issue. Replace them with placeholders.
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version
+      description: The version in .cursor-plugin/plugin.json, or the one the app shows for Teleleo.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: App
+      options:
+        - Grok
+        - Grok Bot
+        - Cursor
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Connecting and signing in
+        - Reading SMS, calls or modems
+        - Sending or replying to SMS
+        - Contacts
+        - Manifests, skills or listing text
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: What you asked
+      description: The prompt you gave the assistant.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Include the tool calls the app showed and any error message.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true

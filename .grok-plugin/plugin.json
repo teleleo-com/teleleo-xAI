@@ -1,11 +1,14 @@
 {
   "name": "teleleo",
   "version": "0.1.0",
-  "description": "Access your Teleleo SIMs, read and send SMS, check call history, and read available call transcripts through Teleleo's hosted MCP server.",
+  "description": "Ask about the calls, call transcripts and texts on your Teleleo line, look up contacts and check your Teleleo modems. Sending texts and creating or editing contacts work only if you allow them when you sign in to Teleleo.",
   "author": {
-    "name": "Teleleo"
+    "name": "Teleleo",
+    "email": "support@teleleo.com"
   },
+  "license": "MIT",
+  "keywords": ["teleleo", "sms", "sim-card", "modem", "call-transcripts", "contacts"],
   "logo": "assets/logo.png",
-  "homepage": "https://teleleo.com",
+  "homepage": "https://ai.teleleo.com/integrations/mcp",
   "repository": "https://github.com/teleleo-com/teleleo-xAI"
 }
